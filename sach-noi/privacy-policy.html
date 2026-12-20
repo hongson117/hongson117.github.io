@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chính sách Quyền riêng tư — Sách Nói</title>
+  <style>
+    :root { color-scheme: light; --bg: #f6f2e8; --card: #fffbf2; --ink: #232c24; --muted: #5a5d54; --accent: #233e32; --line: #dfd7c4; }
+    body { margin: 0; font: 16px/1.7 system-ui, -apple-system, sans-serif; color: var(--ink); background: var(--bg); }
+    main { max-width: 780px; margin: 32px auto; padding: 32px 26px; background: var(--card); border: 1px solid var(--line); border-radius: 18px; }
+    h1 { margin-top: 0; color: var(--accent); font-family: Georgia, serif; }
+    h2 { margin-top: 28px; color: var(--accent); font-size: 20px; }
+    .meta { color: var(--muted); font-size: 14px; }
+    ul { padding-left: 20px; }
+    hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
+    code { background: #eee8d9; padding: 2px 6px; border-radius: 6px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Chính sách Quyền riêng tư — Sách Nói</h1>
+    <p class="meta">Ứng dụng: <strong>Sách Nói</strong> (<code>vn.sachmo.reader</code>) · Phiên bản: 1.0.5 · Hiệu lực từ: 10/12/2026</p>
+
+    <p>Ứng dụng <strong>Sách Nói</strong> được thiết kế để đọc sách điện tử (EPUB, PDF, TXT) và nghe sách bằng giọng đọc AI tiếng Việt chạy hoàn toàn ngoại tuyến (offline) ngay trên thiết bị của bạn. Chúng tôi tôn trọng quyền riêng tư của người dùng và thu thập ít dữ liệu nhất có thể.</p>
+
+    <h2>1. Tệp sách cục bộ &amp; Giọng đọc ngoại tuyến (Offline TTS)</h2>
+    <ul>
+      <li>Tệp EPUB, PDF, TXT do bạn chọn từ bộ nhớ máy (qua trình chọn tệp chuẩn của hệ điều hành Android — Storage Access Framework / iOS Files) chỉ được sao chép vào bộ nhớ riêng của ứng dụng trên thiết bị để đọc và nghe offline.</li>
+      <li>Ứng dụng tích hợp sẵn 2 ấn bản sách miễn phí (<em>Đạo Đức Kinh</em> và <em>Nam Hoa Kinh</em>) cùng 2 mô hình giọng đọc AI ONNX (<strong>Thục Đoan</strong> và <strong>Nam Minh</strong>) chạy <strong>100% ngay trên thiết bị</strong>. Văn bản sách, ghi chú và âm thanh đọc không bao giờ được gửi tới máy chủ của chúng tôi hay bên thứ ba.</li>
+      <li>Ứng dụng không yêu cầu quyền đọc toàn bộ bộ nhớ ngoài (<code>READ_EXTERNAL_STORAGE</code> / <code>MANAGE_EXTERNAL_STORAGE</code>).</li>
+    </ul>
+
+    <h2>2. Kết nối tùy chọn với tài khoản Google (Google Books &amp; Google Drive)</h2>
+    <p>Việc đăng nhập Google là <strong>hoàn toàn tùy chọn</strong>. Nếu bạn chọn kết nối tài khoản Google trong mục <em>Google Sách</em> hoặc <em>Google Drive</em>, ứng dụng chỉ yêu cầu các phạm vi quyền chỉ đọc tối thiểu sau:</p>
+    <ul>
+      <li><code>https://www.googleapis.com/auth/userinfo.email</code>: dùng để hiển thị địa chỉ email tài khoản đang kết nối trong giao diện ứng dụng và lưu gợi ý email cục bộ trên thiết bị.</li>
+      <li><code>https://www.googleapis.com/auth/books</code> (chỉ đọc — GET): dùng để liệt kê các kệ sách cá nhân của bạn trên Google Books và tải trực tiếp các tệp không DRM mà tài khoản của bạn được Google cấp phép về bộ nhớ cục bộ của thiết bị để đọc và nghe offline.</li>
+      <li><code>https://www.googleapis.com/auth/drive.readonly</code> (chỉ đọc — GET): dùng để liệt kê và tải các tệp sách EPUB, PDF, TXT mà bạn chủ động chọn từ Google Drive của mình về bộ nhớ cục bộ của ứng dụng để đọc và nghe offline.</li>
+    </ul>
+    <p><strong>Chính sách sử dụng dữ liệu Google API (Limited Use):</strong> Việc Sách Nói sử dụng và truyền thông tin nhận được từ các API của Google tuân thủ <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, bao gồm các yêu cầu về Sử dụng Hạn chế (Limited Use). Token truy cập OAuth truyền trực tiếp qua HTTPS tới máy chủ Google, không gửi tới máy chủ trung gian của nhà phát triển, không chia sẻ với bên thứ ba, và không dùng cho mục đích quảng cáo cá nhân hóa hay huấn luyện AI.</p>
+
+    <h2>3. Biểu ngữ quảng cáo (Promotional Banners)</h2>
+    <ul>
+      <li>Khi có kết nối Internet, ứng dụng có thể tải biểu ngữ giới thiệu sản phẩm/thương hiệu tĩnh (không cá nhân hóa) từ máy chủ phân phối nội dung của chúng tôi (<code>torrplayer-ads.liensonoptic-vn.workers.dev</code>).</li>
+      <li>Ứng dụng <strong>không</strong> tích hợp SDK quảng cáo bên thứ ba, <strong>không</strong> thu thập mã nhận dạng quảng cáo (Advertising ID / <code>AD_ID</code>), và <strong>không</strong> theo dõi hay lập hồ sơ hành vi người dùng.</li>
+      <li>Người dùng có thể nâng cấp tùy chọn gói <strong>Sách Nói Pro</strong> (mua 1 lần vĩnh viễn qua Google Play Billing / App Store) để tắt hoàn toàn biểu ngữ quảng cáo. Giao dịch thanh toán do Google Play / Apple xử lý trực tiếp; ứng dụng không lưu trữ thông tin thẻ hay tài khoản ngân hàng.</li>
+    </ul>
+
+    <h2>4. Lưu trữ &amp; Xóa dữ liệu</h2>
+    <ul>
+      <li>Mọi sách đã tải/nhập, vị trí đọc, ghi chú cá nhân và tùy chọn giọng đọc/tốc độ chỉ lưu cục bộ trong bộ nhớ riêng của ứng dụng trên thiết bị (<code>allowBackup=false</code> trên Android).</li>
+      <li>Bạn có thể bấm <strong>Đăng xuất</strong> bất kỳ lúc nào để xóa phiên kết nối và gợi ý email, hoặc thu hồi quyền truy cập tại <a href="https://myaccount.google.com/permissions">Cài đặt tài khoản Google</a>.</li>
+      <li>Gỡ cài đặt ứng dụng hoặc chọn <em>Xóa dữ liệu ứng dụng</em> trong cài đặt hệ thống sẽ xóa vĩnh viễn toàn bộ dữ liệu cục bộ.</li>
+    </ul>
+
+    <h2>5. Liên hệ</h2>
+    <p>Nếu có câu hỏi hoặc yêu cầu liên quan đến quyền riêng tư, vui lòng liên hệ:<br>
+    <strong>Nhà phát triển:</strong> Nguyễn Hồng Sơn (Liên Sơn Optical)<br>
+    <strong>Email hỗ trợ:</strong> <a href="mailto:hongson1812@gmail.com">hongson1812@gmail.com</a></p>
+
+    <hr>
+    <h2>Privacy Policy (English Summary)</h2>
+    <p><strong>Sách Nói</strong> (<code>vn.sachmo.reader</code>) is an offline ebook reader and on-device Vietnamese text-to-speech app for EPUB, PDF, and TXT files. All text-to-speech synthesis runs locally on your device using embedded ONNX models; we do not upload your books, reading progress, notes, or audio to any developer server.</p>
+    <p>Connecting your Google account is strictly optional. When enabled, the app requests read-only access to Google Books (<code>https://www.googleapis.com/auth/books</code>), Google Drive (<code>https://www.googleapis.com/auth/drive.readonly</code>), and your verified email (<code>https://www.googleapis.com/auth/userinfo.email</code>) solely to let you browse your own books/files and download user-selected DRM-free EPUB/PDF/TXT files directly to your device for offline reading and narration. OAuth tokens are transmitted exclusively to Google APIs over HTTPS and never to developer servers or third parties. Sách Nói's use and transfer of information received from Google APIs adhere to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+    <p>When online, the app may display static, non-personalized house promotional banners served over HTTPS. The app does not include third-party ad SDKs, does not collect Advertising ID (<code>AD_ID</code>), and does not track or profile users. Contact: <a href="mailto:hongson1812@gmail.com">hongson1812@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
